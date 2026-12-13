@@ -1,0 +1,47 @@
+          Philippine Institute of Volcanology and Seismology
+                       Quezon City, Philippines
+
+                     Earthquake Monitoring Report
+
+Type of Earthquake   Radius of Damage   Affected Province   Intensity   No. of Casualties
+X(10)                999                X(15)               9           99,999
+Tectonic             120                Batangas            5           00,012
+Volcanic             045                Albay               4           00,003
+Total Number of Earthquake for January:       2
+
+Type of Earthquake   Radius of Damage   Affected Province   Intensity   No. of Casualties
+X(10)                999                X(15)               9           99,999
+Tectonic             200                Surigao             7           00,150
+Total Number of Earthquake for February:       1
+
+Type of Earthquake   Radius of Damage   Affected Province   Intensity   No. of Casualties
+X(10)                999                X(15)               9           99,999
+Collapse             010                Benguet             3           00,005
+Tectonic             090                Davao               6           00,034
+Explosion            030                Batangas            4           00,001
+Total Number of Earthquake for March:       3
+
+Type of Earthquake   Radius of Damage   Affected Province   Intensity   No. of Casualties
+X(10)                999                X(15)               9           99,999
+Volcanic             060                Camiguin            5           00,000
+Total Number of Earthquake for May:       1
+
+Type of Earthquake   Radius of Damage   Affected Province   Intensity   No. of Casualties
+X(10)                999                X(15)               9           99,999
+Tectonic             250                Abra                7           00,420
+Tectonic             150                Cebu                6           00,079
+Total Number of Earthquake for July:       2
+
+Type of Earthquake   Radius of Damage   Affected Province   Intensity   No. of Casualties
+X(10)                999                X(15)               9           99,999
+Tectonic             300                Davao               8           01,200
+Tectonic             140                Cotabato            6           00,045
+Total Number of Earthquake for October:       2
+
+Type of Earthquake   Radius of Damage   Affected Province   Intensity   No. of Casualties
+X(10)                999                X(15)               9           99,999
+Volcanic             080                Albay               5           00,008
+Total Number of Earthquake for December:       1
+
+Total no. of Earthquakes for the Year: 012
+Total no. of Casualties for the Year:     1,957

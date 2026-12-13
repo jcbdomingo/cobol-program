@@ -1,0 +1,51 @@
+                               PAG-ASA
+                       Quezon City, Philippines
+
+                           Weather Report
+
+MONTH           NAME OF STORM   SPEED   AFFECTED AREA   CASUALTIES
+PIC X(12)       PIC X(10)       PIC 999 PIC X(10)       PIC 9(5)
+January         Ada             085     Cagayan         00012
+January         Bella           110     Isabela         00030
+Total no. of Storms for January:  2
+
+MONTH           NAME OF STORM   SPEED   AFFECTED AREA   CASUALTIES
+PIC X(12)       PIC X(10)       PIC 999 PIC X(10)       PIC 9(5)
+March           Carina          140     Albay           00105
+Total no. of Storms for March:  1
+
+MONTH           NAME OF STORM   SPEED   AFFECTED AREA   CASUALTIES
+PIC X(12)       PIC X(10)       PIC 999 PIC X(10)       PIC 9(5)
+April           Dindo           075     Samar           00004
+Total no. of Storms for April:  1
+
+MONTH           NAME OF STORM   SPEED   AFFECTED AREA   CASUALTIES
+PIC X(12)       PIC X(10)       PIC 999 PIC X(10)       PIC 9(5)
+June            Emong           120     Bicol           00042
+Total no. of Storms for June:  1
+
+MONTH           NAME OF STORM   SPEED   AFFECTED AREA   CASUALTIES
+PIC X(12)       PIC X(10)       PIC 999 PIC X(10)       PIC 9(5)
+July            Fabian          170     Batanes         00210
+July            Gener           150     Pangasinan      00088
+Total no. of Storms for July:  2
+
+MONTH           NAME OF STORM   SPEED   AFFECTED AREA   CASUALTIES
+PIC X(12)       PIC X(10)       PIC 999 PIC X(10)       PIC 9(5)
+September       Henry           215     Leyte           00501
+September       Isang           105     Quezon          00020
+Total no. of Storms for September:  2
+
+MONTH           NAME OF STORM   SPEED   AFFECTED AREA   CASUALTIES
+PIC X(12)       PIC X(10)       PIC 999 PIC X(10)       PIC 9(5)
+November        Josie           155     Aurora          00067
+Total no. of Storms for November:  1
+
+MONTH           NAME OF STORM   SPEED   AFFECTED AREA   CASUALTIES
+PIC X(12)       PIC X(10)       PIC 999 PIC X(10)       PIC 9(5)
+December        Karding         185     Albay           00150
+Total no. of Storms for December:  1
+
+Total No. of Storms for the Year:  11
+Most Affected Area: Leyte
+Total No. of Casualties for the Year:     1,229

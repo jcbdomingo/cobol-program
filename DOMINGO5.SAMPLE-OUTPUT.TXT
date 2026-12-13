@@ -1,0 +1,263 @@
+
+==================================================
+   ABC COMPANY MONTHLY PAYROLL STATEMENT
+==================================================
+EMPLOYEE ID   : E0001
+EMPLOYEE NAME : Juan Dela Cruz
+DEPARTMENT    : IT
+POSITION      : Programmer
+--------------------------------------------------
+SALARY AND ATTENDANCE
+--------------------------------------------------
+Monthly Salary       :    33,000.00
+Daily Rate           :     1,500.00
+Hourly Rate          :       187.50
+Regular Working Days :           22
+Days Worked          :           22
+Days Absent          :            0
+Absence Deduction    :         0.00
+Earned Basic Salary  :    33,000.00
+--------------------------------------------------
+OVERTIME AND ALLOWANCES
+--------------------------------------------------
+Overtime Hours       :           10
+Overtime Rate        :       234.38
+Overtime Pay         :     2,343.75
+Transportation Allow.:     1,500.00
+Meal Allowance       :     1,000.00
+Other Allowance      :       500.00
+Total Allowances     :     3,000.00
+
+GROSS PAY            :    38,343.75
+--------------------------------------------------
+DEDUCTIONS
+--------------------------------------------------
+SSS Contribution     :     1,485.00
+PhilHealth Contrib.  :       825.00
+Pag-IBIG Contrib.    :       660.00
+Mandatory Contrib.   :     2,970.00
+Taxable Income       :    35,373.75
+Withholding Tax      :     3,537.38
+Loan Deduction       :     2,000.00
+Other Deduction      :       300.00
+Total Other Ded.     :     2,300.00
+
+TOTAL DEDUCTIONS     :     8,807.38
+--------------------------------------------------
+NET PAY              :    29,536.37
+==================================================
+
+==================================================
+   ABC COMPANY MONTHLY PAYROLL STATEMENT
+==================================================
+EMPLOYEE ID   : E0002
+EMPLOYEE NAME : Maria Santos
+DEPARTMENT    : HR
+POSITION      : HR Officer
+--------------------------------------------------
+SALARY AND ATTENDANCE
+--------------------------------------------------
+Monthly Salary       :    22,000.00
+Daily Rate           :     1,000.00
+Hourly Rate          :       125.00
+Regular Working Days :           22
+Days Worked          :           20
+Days Absent          :            2
+Absence Deduction    :     2,000.00
+Earned Basic Salary  :    20,000.00
+--------------------------------------------------
+OVERTIME AND ALLOWANCES
+--------------------------------------------------
+Overtime Hours       :            8
+Overtime Rate        :       156.25
+Overtime Pay         :     1,250.00
+Transportation Allow.:     1,000.00
+Meal Allowance       :       800.00
+Other Allowance      :       200.00
+Total Allowances     :     2,000.00
+
+GROSS PAY            :    23,250.00
+--------------------------------------------------
+DEDUCTIONS
+--------------------------------------------------
+SSS Contribution     :       900.00
+PhilHealth Contrib.  :       500.00
+Pag-IBIG Contrib.    :       400.00
+Mandatory Contrib.   :     1,800.00
+Taxable Income       :    21,450.00
+Withholding Tax      :     1,072.50
+Loan Deduction       :     1,000.00
+Other Deduction      :       200.00
+Total Other Ded.     :     1,200.00
+
+TOTAL DEDUCTIONS     :     4,072.50
+--------------------------------------------------
+NET PAY              :    19,177.50
+==================================================
+
+==================================================
+   ABC COMPANY MONTHLY PAYROLL STATEMENT
+==================================================
+EMPLOYEE ID   : E0003
+EMPLOYEE NAME : Pedro Reyes
+DEPARTMENT    : Finance
+POSITION      : Accountant
+--------------------------------------------------
+SALARY AND ATTENDANCE
+--------------------------------------------------
+Monthly Salary       :    44,000.00
+Daily Rate           :     2,000.00
+Hourly Rate          :       250.00
+Regular Working Days :           22
+Days Worked          :           21
+Days Absent          :            1
+Absence Deduction    :     2,000.00
+Earned Basic Salary  :    42,000.00
+--------------------------------------------------
+OVERTIME AND ALLOWANCES
+--------------------------------------------------
+Overtime Hours       :           12
+Overtime Rate        :       312.50
+Overtime Pay         :     3,750.00
+Transportation Allow.:     2,000.00
+Meal Allowance       :     1,500.00
+Other Allowance      :       500.00
+Total Allowances     :     4,000.00
+
+GROSS PAY            :    49,750.00
+--------------------------------------------------
+DEDUCTIONS
+--------------------------------------------------
+SSS Contribution     :     1,890.00
+PhilHealth Contrib.  :     1,050.00
+Pag-IBIG Contrib.    :       840.00
+Mandatory Contrib.   :     3,780.00
+Taxable Income       :    45,970.00
+Withholding Tax      :     4,597.00
+Loan Deduction       :     3,000.00
+Other Deduction      :       500.00
+Total Other Ded.     :     3,500.00
+
+TOTAL DEDUCTIONS     :    11,877.00
+--------------------------------------------------
+NET PAY              :    37,873.00
+==================================================
+
+==================================================
+   ABC COMPANY MONTHLY PAYROLL STATEMENT
+==================================================
+EMPLOYEE ID   : E0004
+EMPLOYEE NAME : Ana Garcia
+DEPARTMENT    : Admin
+POSITION      : Admin Officer
+--------------------------------------------------
+SALARY AND ATTENDANCE
+--------------------------------------------------
+Monthly Salary       :    26,400.00
+Daily Rate           :     1,200.00
+Hourly Rate          :       150.00
+Regular Working Days :           22
+Days Worked          :           19
+Days Absent          :            3
+Absence Deduction    :     3,600.00
+Earned Basic Salary  :    22,800.00
+--------------------------------------------------
+OVERTIME AND ALLOWANCES
+--------------------------------------------------
+Overtime Hours       :            5
+Overtime Rate        :       187.50
+Overtime Pay         :       937.50
+Transportation Allow.:     1,200.00
+Meal Allowance       :       800.00
+Other Allowance      :       300.00
+Total Allowances     :     2,300.00
+
+GROSS PAY            :    26,037.50
+--------------------------------------------------
+DEDUCTIONS
+--------------------------------------------------
+SSS Contribution     :     1,026.00
+PhilHealth Contrib.  :       570.00
+Pag-IBIG Contrib.    :       456.00
+Mandatory Contrib.   :     2,052.00
+Taxable Income       :    23,985.50
+Withholding Tax      :     1,199.28
+Loan Deduction       :     1,500.00
+Other Deduction      :       250.00
+Total Other Ded.     :     1,750.00
+
+TOTAL DEDUCTIONS     :     5,001.28
+--------------------------------------------------
+NET PAY              :    21,036.22
+==================================================
+
+==================================================
+   ABC COMPANY MONTHLY PAYROLL STATEMENT
+==================================================
+EMPLOYEE ID   : E0005
+EMPLOYEE NAME : Jose Mendoza
+DEPARTMENT    : IT
+POSITION      : IT Manager
+--------------------------------------------------
+SALARY AND ATTENDANCE
+--------------------------------------------------
+Monthly Salary       :    66,000.00
+Daily Rate           :     3,000.00
+Hourly Rate          :       375.00
+Regular Working Days :           22
+Days Worked          :           22
+Days Absent          :            0
+Absence Deduction    :         0.00
+Earned Basic Salary  :    66,000.00
+--------------------------------------------------
+OVERTIME AND ALLOWANCES
+--------------------------------------------------
+Overtime Hours       :           15
+Overtime Rate        :       468.75
+Overtime Pay         :     7,031.25
+Transportation Allow.:     3,000.00
+Meal Allowance       :     2,000.00
+Other Allowance      :     1,000.00
+Total Allowances     :     6,000.00
+
+GROSS PAY            :    79,031.25
+--------------------------------------------------
+DEDUCTIONS
+--------------------------------------------------
+SSS Contribution     :     2,970.00
+PhilHealth Contrib.  :     1,650.00
+Pag-IBIG Contrib.    :     1,320.00
+Mandatory Contrib.   :     5,940.00
+Taxable Income       :    73,091.25
+Withholding Tax      :    10,963.69
+Loan Deduction       :     5,000.00
+Other Deduction      :     1,000.00
+Total Other Ded.     :     6,000.00
+
+TOTAL DEDUCTIONS     :    22,903.69
+--------------------------------------------------
+NET PAY              :    56,127.56
+==================================================
+
+
+                          ABC COMPANY
+               CONSOLIDATED MONTHLY PAYROLL REPORT
+           All monetary amounts in Philippine pesos
+
+Employee ID   Employee Name            Gross Pay    Deductions       Net Pay
+E0001         Juan Dela Cruz           38,343.75      8,807.38     29,536.37
+E0002         Maria Santos             23,250.00      4,072.50     19,177.50
+E0003         Pedro Reyes              49,750.00     11,877.00     37,873.00
+E0004         Ana Garcia               26,037.50      5,001.28     21,036.22
+E0005         Jose Mendoza             79,031.25     22,903.69     56,127.56
+TOTAL                                 216,412.50     52,661.85    163,750.65
+
+SUMMARY
+Total Employees Processed     :            5
+Total Earned Basic Salary     :   183,800.00
+Total Overtime Pay            :    15,312.50
+Total Allowances              :    17,300.00
+Total Mandatory Contributions :    16,542.00
+Total Withholding Tax         :    21,369.85
+Average Net Pay               :    32,750.13
+Total Payroll Disbursement    :   163,750.65

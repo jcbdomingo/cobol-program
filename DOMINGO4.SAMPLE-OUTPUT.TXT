@@ -1,0 +1,315 @@
+====================================================================
+                  ABC CREDIT CARD CORPORATION
+             MONTHLY CREDIT CARD STATEMENT NOVEMBER 2026
+====================================================================
+ACCOUNT NUMBER                : CC00000001
+CARDHOLDER NAME               : JUAN DELA CRUZ
+CARD NUMBER                   : XXXXXXXXXXXX0001
+CARD TYPE                     : GOLD
+BILLING DATE                  : 11/30/2026
+PAYMENT DUE DATE              : 12/21/2026
+--------------------------------------------------------------------
+ACCOUNT INFORMATION
+--------------------------------------------------------------------
+CREDIT LIMIT                  :   100,000.00
+AVAILABLE CREDIT LIMIT        :    70,100.00
+ACCOUNT STATUS                : GOOD STANDING
+--------------------------------------------------------------------
+PURCHASE TRANSACTIONS
+--------------------------------------------------------------------
+DATE         MERCHANT                  CATEGORY              AMOUNT
+--------------------------------------------------------------------
+11/03/2026   SM Supermarket            Grocery             3,500.00
+11/07/2026   Jollibee                  Dining              1,250.00
+11/12/2026   Abenson                   Electronics         8,000.00
+11/18/2026   Shell                     Fuel                2,500.00
+11/25/2026   SM Store                  Shopping            4,750.00
+--------------------------------------------------------------------
+TOTAL PURCHASES                                           20,000.00
+--------------------------------------------------------------------
+BILLING SUMMARY
+--------------------------------------------------------------------
+PREVIOUS OUTSTANDING BALANCE  :    20,000.00
+PREVIOUS MINIMUM AMOUNT DUE   :     1,000.00
+LESS: PAYMENTS RECEIVED       :    10,000.00
+UNPAID PREVIOUS BALANCE       :    10,000.00
+EXCESS PAYMENT                :         0.00
+
+ADD: TOTAL PURCHASES          :    20,000.00
+
+FEES AND CHARGES:
+  FINANCE CHARGE              :       300.00
+  LATE PAYMENT CHARGE         :         0.00
+  ANNUAL MEMBERSHIP FEE       :         0.00
+  OVERLIMIT FEE               :         0.00
+  OTHER CHARGES               :       100.00
+TOTAL FEES AND CHARGES        :       400.00
+
+LESS: CREDIT ADJUSTMENTS      :       500.00
+--------------------------------------------------------------------
+TOTAL OUTSTANDING BALANCE     :    29,900.00
+MINIMUM AMOUNT DUE            :     1,495.00
+OVERLIMIT AMOUNT              :         0.00
+PAYMENT DUE DATE              : 12/21/2026
+--------------------------------------------------------------------
+PURCHASE STATISTICS
+TOTAL NUMBER OF PURCHASES     : 5
+AVERAGE PURCHASE AMOUNT       :     4,000.00
+HIGHEST PURCHASE AMOUNT       :     8,000.00
+LOWEST PURCHASE AMOUNT        :     1,250.00
+====================================================================
+THANK YOU FOR USING ABC CREDIT CARD.
+====================================================================
+
+====================================================================
+                  ABC CREDIT CARD CORPORATION
+             MONTHLY CREDIT CARD STATEMENT NOVEMBER 2026
+====================================================================
+ACCOUNT NUMBER                : CC00000002
+CARDHOLDER NAME               : MARIA SANTOS
+CARD NUMBER                   : XXXXXXXXXXXX0002
+CARD TYPE                     : CLASSIC
+BILLING DATE                  : 11/30/2026
+PAYMENT DUE DATE              : 12/21/2026
+--------------------------------------------------------------------
+ACCOUNT INFORMATION
+--------------------------------------------------------------------
+CREDIT LIMIT                  :    50,000.00
+AVAILABLE CREDIT LIMIT        :    38,700.00
+ACCOUNT STATUS                : GOOD STANDING
+--------------------------------------------------------------------
+PURCHASE TRANSACTIONS
+--------------------------------------------------------------------
+DATE         MERCHANT                  CATEGORY              AMOUNT
+--------------------------------------------------------------------
+11/02/2026   Puregold                  Grocery             2,000.00
+11/08/2026   Starbucks                 Dining              1,500.00
+11/14/2026   Zara                      Shopping            3,000.00
+11/19/2026   Petron                    Fuel                  800.00
+11/26/2026   Cebu Pacific              Travel              2,700.00
+--------------------------------------------------------------------
+TOTAL PURCHASES                                           10,000.00
+--------------------------------------------------------------------
+BILLING SUMMARY
+--------------------------------------------------------------------
+PREVIOUS OUTSTANDING BALANCE  :    15,000.00
+PREVIOUS MINIMUM AMOUNT DUE   :       750.00
+LESS: PAYMENTS RECEIVED       :    15,000.00
+UNPAID PREVIOUS BALANCE       :         0.00
+EXCESS PAYMENT                :         0.00
+
+ADD: TOTAL PURCHASES          :    10,000.00
+
+FEES AND CHARGES:
+  FINANCE CHARGE              :         0.00
+  LATE PAYMENT CHARGE         :         0.00
+  ANNUAL MEMBERSHIP FEE       :     1,500.00
+  OVERLIMIT FEE               :         0.00
+  OTHER CHARGES               :         0.00
+TOTAL FEES AND CHARGES        :     1,500.00
+
+LESS: CREDIT ADJUSTMENTS      :       200.00
+--------------------------------------------------------------------
+TOTAL OUTSTANDING BALANCE     :    11,300.00
+MINIMUM AMOUNT DUE            :       565.00
+OVERLIMIT AMOUNT              :         0.00
+PAYMENT DUE DATE              : 12/21/2026
+--------------------------------------------------------------------
+PURCHASE STATISTICS
+TOTAL NUMBER OF PURCHASES     : 5
+AVERAGE PURCHASE AMOUNT       :     2,000.00
+HIGHEST PURCHASE AMOUNT       :     3,000.00
+LOWEST PURCHASE AMOUNT        :       800.00
+====================================================================
+THANK YOU FOR USING ABC CREDIT CARD.
+====================================================================
+
+====================================================================
+                  ABC CREDIT CARD CORPORATION
+             MONTHLY CREDIT CARD STATEMENT NOVEMBER 2026
+====================================================================
+ACCOUNT NUMBER                : CC00000003
+CARDHOLDER NAME               : PEDRO REYES
+CARD NUMBER                   : XXXXXXXXXXXX0003
+CARD TYPE                     : PLATINUM
+BILLING DATE                  : 11/30/2026
+PAYMENT DUE DATE              : 12/21/2026
+--------------------------------------------------------------------
+ACCOUNT INFORMATION
+--------------------------------------------------------------------
+CREDIT LIMIT                  :   200,000.00
+AVAILABLE CREDIT LIMIT        :    80,510.00
+ACCOUNT STATUS                : PAST DUE
+--------------------------------------------------------------------
+PURCHASE TRANSACTIONS
+--------------------------------------------------------------------
+DATE         MERCHANT                  CATEGORY              AMOUNT
+--------------------------------------------------------------------
+11/04/2026   Cebu Pacific              Travel             15,000.00
+11/09/2026   Nestle Cafe               Dining              8,500.00
+11/15/2026   Abenson                   Electronics        25,000.00
+11/21/2026   Shell                     Fuel                6,500.00
+11/27/2026   Rustans                   Shopping           10,000.00
+--------------------------------------------------------------------
+TOTAL PURCHASES                                           65,000.00
+--------------------------------------------------------------------
+BILLING SUMMARY
+--------------------------------------------------------------------
+PREVIOUS OUTSTANDING BALANCE  :    50,000.00
+PREVIOUS MINIMUM AMOUNT DUE   :     2,500.00
+LESS: PAYMENTS RECEIVED       :     2,000.00
+UNPAID PREVIOUS BALANCE       :    48,000.00
+EXCESS PAYMENT                :         0.00
+
+ADD: TOTAL PURCHASES          :    65,000.00
+
+FEES AND CHARGES:
+  FINANCE CHARGE              :     1,440.00
+  LATE PAYMENT CHARGE         :       850.00
+  ANNUAL MEMBERSHIP FEE       :     5,000.00
+  OVERLIMIT FEE               :         0.00
+  OTHER CHARGES               :       200.00
+TOTAL FEES AND CHARGES        :     7,490.00
+
+LESS: CREDIT ADJUSTMENTS      :     1,000.00
+--------------------------------------------------------------------
+TOTAL OUTSTANDING BALANCE     :   119,490.00
+MINIMUM AMOUNT DUE            :     5,974.50
+OVERLIMIT AMOUNT              :         0.00
+PAYMENT DUE DATE              : 12/21/2026
+--------------------------------------------------------------------
+PURCHASE STATISTICS
+TOTAL NUMBER OF PURCHASES     : 5
+AVERAGE PURCHASE AMOUNT       :    13,000.00
+HIGHEST PURCHASE AMOUNT       :    25,000.00
+LOWEST PURCHASE AMOUNT        :     6,500.00
+====================================================================
+THANK YOU FOR USING ABC CREDIT CARD.
+====================================================================
+
+====================================================================
+                  ABC CREDIT CARD CORPORATION
+             MONTHLY CREDIT CARD STATEMENT NOVEMBER 2026
+====================================================================
+ACCOUNT NUMBER                : CC00000004
+CARDHOLDER NAME               : ANA GARCIA
+CARD NUMBER                   : XXXXXXXXXXXX0004
+CARD TYPE                     : GOLD
+BILLING DATE                  : 11/30/2026
+PAYMENT DUE DATE              : 12/21/2026
+--------------------------------------------------------------------
+ACCOUNT INFORMATION
+--------------------------------------------------------------------
+CREDIT LIMIT                  :    80,000.00
+AVAILABLE CREDIT LIMIT        :     1,200.00
+ACCOUNT STATUS                : GOOD STANDING
+--------------------------------------------------------------------
+PURCHASE TRANSACTIONS
+--------------------------------------------------------------------
+DATE         MERCHANT                  CATEGORY              AMOUNT
+--------------------------------------------------------------------
+11/05/2026   Robinsons Grocery         Grocery             5,000.00
+11/10/2026   Mang Inasal               Dining              3,500.00
+11/16/2026   SM Store                  Shopping            7,000.00
+11/22/2026   Caltex                    Fuel                2,500.00
+11/28/2026   National Book Store       Shopping            4,000.00
+--------------------------------------------------------------------
+TOTAL PURCHASES                                           22,000.00
+--------------------------------------------------------------------
+BILLING SUMMARY
+--------------------------------------------------------------------
+PREVIOUS OUTSTANDING BALANCE  :    60,000.00
+PREVIOUS MINIMUM AMOUNT DUE   :     3,000.00
+LESS: PAYMENTS RECEIVED       :     5,000.00
+UNPAID PREVIOUS BALANCE       :    55,000.00
+EXCESS PAYMENT                :         0.00
+
+ADD: TOTAL PURCHASES          :    22,000.00
+
+FEES AND CHARGES:
+  FINANCE CHARGE              :     1,650.00
+  LATE PAYMENT CHARGE         :         0.00
+  ANNUAL MEMBERSHIP FEE       :         0.00
+  OVERLIMIT FEE               :         0.00
+  OTHER CHARGES               :       150.00
+TOTAL FEES AND CHARGES        :     1,800.00
+
+LESS: CREDIT ADJUSTMENTS      :         0.00
+--------------------------------------------------------------------
+TOTAL OUTSTANDING BALANCE     :    78,800.00
+MINIMUM AMOUNT DUE            :     3,940.00
+OVERLIMIT AMOUNT              :         0.00
+PAYMENT DUE DATE              : 12/21/2026
+--------------------------------------------------------------------
+PURCHASE STATISTICS
+TOTAL NUMBER OF PURCHASES     : 5
+AVERAGE PURCHASE AMOUNT       :     4,400.00
+HIGHEST PURCHASE AMOUNT       :     7,000.00
+LOWEST PURCHASE AMOUNT        :     2,500.00
+====================================================================
+THANK YOU FOR USING ABC CREDIT CARD.
+====================================================================
+
+====================================================================
+                  ABC CREDIT CARD CORPORATION
+             MONTHLY CREDIT CARD STATEMENT NOVEMBER 2026
+====================================================================
+ACCOUNT NUMBER                : CC00000005
+CARDHOLDER NAME               : JOSE MENDOZA
+CARD NUMBER                   : XXXXXXXXXXXX0005
+CARD TYPE                     : CLASSIC
+BILLING DATE                  : 11/30/2026
+PAYMENT DUE DATE              : 12/21/2026
+--------------------------------------------------------------------
+ACCOUNT INFORMATION
+--------------------------------------------------------------------
+CREDIT LIMIT                  :    30,000.00
+AVAILABLE CREDIT LIMIT        :         0.00
+ACCOUNT STATUS                : OVERLIMIT
+--------------------------------------------------------------------
+PURCHASE TRANSACTIONS
+--------------------------------------------------------------------
+DATE         MERCHANT                  CATEGORY              AMOUNT
+--------------------------------------------------------------------
+11/03/2026   Puregold                  Grocery             3,000.00
+11/08/2026   Jollibee                  Dining              2,500.00
+11/13/2026   Mercury Drug              Shopping            4,000.00
+11/20/2026   Shell                     Fuel                1,500.00
+11/29/2026   Lazada                    Shopping            2,000.00
+--------------------------------------------------------------------
+TOTAL PURCHASES                                           13,000.00
+--------------------------------------------------------------------
+BILLING SUMMARY
+--------------------------------------------------------------------
+PREVIOUS OUTSTANDING BALANCE  :    25,000.00
+PREVIOUS MINIMUM AMOUNT DUE   :     1,250.00
+LESS: PAYMENTS RECEIVED       :       500.00
+UNPAID PREVIOUS BALANCE       :    24,500.00
+EXCESS PAYMENT                :         0.00
+
+ADD: TOTAL PURCHASES          :    13,000.00
+
+FEES AND CHARGES:
+  FINANCE CHARGE              :       735.00
+  LATE PAYMENT CHARGE         :       850.00
+  ANNUAL MEMBERSHIP FEE       :         0.00
+  OVERLIMIT FEE               :       500.00
+  OTHER CHARGES               :       100.00
+TOTAL FEES AND CHARGES        :     2,185.00
+
+LESS: CREDIT ADJUSTMENTS      :         0.00
+--------------------------------------------------------------------
+TOTAL OUTSTANDING BALANCE     :    39,685.00
+MINIMUM AMOUNT DUE            :     1,984.25
+OVERLIMIT AMOUNT              :     9,685.00
+PAYMENT DUE DATE              : 12/21/2026
+--------------------------------------------------------------------
+PURCHASE STATISTICS
+TOTAL NUMBER OF PURCHASES     : 5
+AVERAGE PURCHASE AMOUNT       :     2,600.00
+HIGHEST PURCHASE AMOUNT       :     4,000.00
+LOWEST PURCHASE AMOUNT        :     1,500.00
+====================================================================
+THANK YOU FOR USING ABC CREDIT CARD.
+====================================================================
+
